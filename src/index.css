@@ -1,0 +1,198 @@
+/* Import Inter font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Utopia Design System - Apple-inspired with futuristic AI elements
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base neutrals - Apple inspired */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 6%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 6%;
+    --card-glass: 0 0% 98%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 6%;
+
+    /* Primary - Deep space black with subtle blue undertone */
+    --primary: 220 20% 8%;
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 220 15% 15%;
+
+    /* Secondary - Warm graphite */
+    --secondary: 210 10% 93%;
+    --secondary-foreground: 220 20% 8%;
+    --secondary-dark: 210 15% 85%;
+
+    /* Muted tones */
+    --muted: 210 10% 96%;
+    --muted-foreground: 220 10% 45%;
+
+    /* Accent - Custom color */
+    --accent: 240 98% 58%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 240 98% 85%;
+    --accent-glow: 240 98% 70%;
+
+    /* Success - Electric green */
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning - Amber */
+    --warning: 45 90% 55%;
+    --warning-foreground: 0 0% 6%;
+
+    /* Destructive */
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders and inputs */
+    --border: 220 10% 90%;
+    --input: 220 10% 96%;
+    --ring: 210 100% 56%;
+
+
+    /* Radii - Apple-style subtle curves */
+    --radius: 0.75rem;
+    --radius-sm: 0.5rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+
+    /* Gradients - Futuristic tech gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 20% 8%), hsl(220 15% 15%));
+    --gradient-accent: linear-gradient(135deg, hsl(240, 98%, 58%), hsl(210 100% 70%));
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.1), hsl(0 0% 100% / 0.05));
+    --gradient-hero: linear-gradient(135deg, hsl(220 20% 8%), hsl(210 100% 20%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 10% 98%));
+
+    /* Shadows - Elegant depth */
+    --shadow-sm: 0 1px 2px 0 hsl(220 20% 8% / 0.05);
+    --shadow: 0 1px 3px 0 hsl(220 20% 8% / 0.1), 0 1px 2px -1px hsl(220 20% 8% / 0.1);
+    --shadow-md: 0 4px 6px -1px hsl(220 20% 8% / 0.1), 0 2px 4px -2px hsl(220 20% 8% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(220 20% 8% / 0.1), 0 4px 6px -4px hsl(220 20% 8% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(220 20% 8% / 0.1), 0 8px 10px -6px hsl(220 20% 8% / 0.1);
+    --shadow-glow: 0 0 40px hsl(210 100% 56% / 0.3);
+    --shadow-accent: 0 10px 30px -5px hsl(210 100% 56% / 0.4);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    /* Dark mode - Deep space theme */
+    --background: 220 20% 4%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 20% 6%;
+    --card-foreground: 0 0% 95%;
+    --card-glass: 220 20% 8%;
+
+    --popover: 220 20% 6%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 0 0% 95%;
+    --primary-foreground: 220 20% 8%;
+    --primary-light: 0 0% 85%;
+
+    --secondary: 220 15% 12%;
+    --secondary-foreground: 0 0% 95%;
+    --secondary-dark: 220 15% 8%;
+
+    --muted: 220 15% 10%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 240 98% 58%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 240 98% 85%;
+    --accent-glow: 240 98% 70%;
+
+    --success: 142 70% 50%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 95%;
+
+    --border: 220 15% 15%;
+    --input: 220 15% 12%;
+    --ring: 210 100% 56%;
+
+    /* Dark gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 20% 4%), hsl(220 15% 8%));
+    --gradient-accent: linear-gradient(135deg, hsl(240, 98%, 58%), hsl(210 100% 70%));
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.05), hsl(0 0% 100% / 0.02));
+    --gradient-hero: linear-gradient(135deg, hsl(220 20% 4%), hsl(210 100% 10%));
+    --gradient-subtle: linear-gradient(180deg, hsl(220 20% 4%), hsl(220 15% 6%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+    background: linear-gradient(135deg, #05070f 0%, #070a18 50%, #0a1026 85%, #151c3b 100%);
+    min-height: 100vh;
+  }
+
+  /* Typography - Apple-inspired */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  /* Smooth scrolling sections */
+  .section-fade {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+
+  .section-fade.in-view {
+    @apply opacity-100 translate-y-0;
+  }
+
+  /* Glass morphism effect */
+  .glass {
+    background: var(--gradient-glass);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--border) / 0.2);
+  }
+
+  /* Glow effects */
+  .glow-accent {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Hero gradient background */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+}
